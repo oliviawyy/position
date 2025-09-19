@@ -1,0 +1,47 @@
+/* Reset */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #b3ecec;
+}
+
+.pai{
+    width: 1000px;
+    height: 900px;
+    border: 2px solid rgb(11, 186, 255);
+    position: relative;
+
+}
+
+.tamanho{
+    width: 200px;
+    height: 200px;
+}
+
+.filho01{
+    background-color: rgb(165, 213, 230);
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.filho02{
+    background-color: rgb(153, 217, 238);
+    position: absolute;
+}
+.filho03{
+    background-color: rgb(148, 212, 233);
+    position: absolute;
+    
+}
+.filho04{
+    background-color: rgb(130, 202, 226);
+    position: absolute;
+}
+
+
+
